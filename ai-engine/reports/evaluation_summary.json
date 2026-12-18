@@ -1,0 +1,182 @@
+{
+  "architecture": "MobileNetV3Small (alpha=1.0, 224x224, Float32)",
+  "elapsed_seconds": 163.76,
+  "test_loss": 0.4789,
+  "test_accuracy": 0.8125,
+  "classification_report": {
+    "Battery": {
+      "precision": 0.8285714285714286,
+      "recall": 0.9666666666666667,
+      "f1-score": 0.8923076923076924,
+      "support": 30.0
+    },
+    "Cardboard": {
+      "precision": 0.88,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.8,
+      "support": 30.0
+    },
+    "E-waste": {
+      "precision": 0.9642857142857143,
+      "recall": 0.9,
+      "f1-score": 0.9310344827586207,
+      "support": 30.0
+    },
+    "Glass": {
+      "precision": 0.7586206896551724,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.7457627118644068,
+      "support": 30.0
+    },
+    "Metal": {
+      "precision": 0.7222222222222222,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.7878787878787878,
+      "support": 30.0
+    },
+    "Organic": {
+      "precision": 1.0,
+      "recall": 0.9333333333333333,
+      "f1-score": 0.9655172413793104,
+      "support": 30.0
+    },
+    "Paper": {
+      "precision": 0.7096774193548387,
+      "recall": 0.7333333333333333,
+      "f1-score": 0.7213114754098361,
+      "support": 30.0
+    },
+    "Plastic": {
+      "precision": 0.6785714285714286,
+      "recall": 0.6333333333333333,
+      "f1-score": 0.6551724137931034,
+      "support": 30.0
+    },
+    "accuracy": 0.8125,
+    "macro avg": {
+      "precision": 0.8177436128326006,
+      "recall": 0.8125,
+      "f1-score": 0.8123731006739697,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.8177436128326007,
+      "recall": 0.8125,
+      "f1-score": 0.8123731006739697,
+      "support": 240.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      29,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      4,
+      22,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      27,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      22,
+      2,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      26,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      28,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      2,
+      0,
+      22,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      5,
+      0,
+      2,
+      19
+    ]
+  ],
+  "tflite": {
+    "tflite_size_mb": 3.581,
+    "input_shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "input_dtype": "float32",
+    "output_shape": [
+      1,
+      8
+    ],
+    "output_dtype": "float32",
+    "keras_tflite_parity": "8/8",
+    "max_abs_diff": 1.817941665649414e-06,
+    "avg_latency_ms": 8.6
+  },
+  "stage1_val_acc": [
+    0.6125,
+    0.725,
+    0.7667,
+    0.7875,
+    0.8042,
+    0.8208
+  ],
+  "stage2_val_acc": [
+    0.8458,
+    0.8375,
+    0.8458
+  ]
+}

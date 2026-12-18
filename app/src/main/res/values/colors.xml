@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_mint_cream">#F7FAF8</color>
+    <color name="primary_forest">#1B4332</color>
+    <color name="primary_forest_dark">#122D21</color>
+    <color name="sage_accent">#40916C</color>
+    <color name="sage_tint">#E8F3EE</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_slate">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="border_soft">#DCE6E0</color>
+    <color name="status_online">#16A34A</color>
+    <color name="status_offline">#D97706</color>
+    <color name="danger_crimson">#DC2626</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

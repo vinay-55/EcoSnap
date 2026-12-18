@@ -1,0 +1,75 @@
+{
+  "total_images": 1600,
+  "total_size_mb": 14.79,
+  "elapsed_seconds": 184.79,
+  "image_size": [
+    224,
+    224
+  ],
+  "random_seed": 42,
+  "sources": {
+    "garythung/trashnet": {
+      "Battery": 0,
+      "Cardboard": 200,
+      "E-waste": 0,
+      "Glass": 200,
+      "Metal": 200,
+      "Organic": 0,
+      "Paper": 200,
+      "Plastic": 200
+    },
+    "NeoAivara/Waste_Classification_data": {
+      "Battery": 200,
+      "Cardboard": 0,
+      "E-waste": 0,
+      "Glass": 0,
+      "Metal": 0,
+      "Organic": 200,
+      "Paper": 0,
+      "Plastic": 0
+    },
+    "GIZ/E-Waste-Database": 200
+  },
+  "splits": {
+    "Battery": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Cardboard": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "E-waste": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Glass": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Metal": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Organic": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Paper": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    },
+    "Plastic": {
+      "train": 140,
+      "val": 30,
+      "test": 30
+    }
+  }
+}

@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">EcoSnap</string>
+    <string name="new_chat">New Chat</string>
+    <string name="new_chat_plus">+ New Chat</string>
+    <string name="login">Login</string>
+    <string name="my_collection_tickets">My Collection Tickets</string>
+    <string name="system_health_check">System Health Check</string>
+    <string name="empty_headline">Check your waste &amp; know how to dispose of it</string>
+    <string name="empty_subtitle">Snap a photo, pick from gallery, or type an item below. Runs 100% offline on-device.</string>
+    <string name="input_hint">Ask about waste, or attach a photo...</string>
+    <string name="raise_collection_ticket">RAISE COLLECTION TICKET</string>
+    <string name="camera">Camera</string>
+    <string name="camera_subtitle">Take a new waste photo</string>
+    <string name="gallery_photo">Gallery / Photo</string>
+    <string name="gallery_subtitle">Pick an existing image</string>
+    <string name="recent_scans">Recent Chats</string>
+    <string name="no_saved_chats">No past waste scans yet. Start a new chat!</string>
+    <string name="no_tickets_yet">No collection tickets yet.\nScan eligible waste and tap \"RAISE COLLECTION TICKET\".</string>
+    <string name="offline_banner_text">Offline Mode • On-device ML &amp; Room active</string>
+    <string name="google_web_client_id">175865088438-6v5eub3n7p83o7bfmg5fr2p5tj9u703f.apps.googleusercontent.com</string>
+</resources>

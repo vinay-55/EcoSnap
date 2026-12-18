@@ -1,0 +1,251 @@
+{
+  "version": "2.0.0",
+  "categories": [
+    {
+      "id": "Battery",
+      "category": "Battery (Lithium-ion, AA/AAA, Lead-Acid)",
+      "shortLabel": "Battery",
+      "colorHex": "#A855F7",
+      "minWeightKg": 1.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "battery",
+        "batteries",
+        "lithium",
+        "li-ion",
+        "aa battery",
+        "aaa battery",
+        "cell",
+        "powerbank",
+        "power bank",
+        "lead acid",
+        "button cell",
+        "coin cell",
+        "laptop battery",
+        "phone battery",
+        "alkaline"
+      ],
+      "disposalInstructions": [
+        "HAZARDOUS E-WASTE: Never throw batteries in household dry or wet trash due to fire and toxic leak risks.",
+        "Tape over exposed metal terminals (especially on lithium-ion and 9V batteries) with non-conductive electrical tape.",
+        "Store upright in a cool, dry, non-metal container until certified hazardous pickup or drop-off."
+      ],
+      "eligibilityNote": "Eligible for specialized hazardous battery pickup (Minimum: 1 kg)."
+    },
+    {
+      "id": "Cardboard",
+      "category": "Cardboard (Corrugated Boxes & Cartons)",
+      "shortLabel": "Cardboard",
+      "colorHex": "#16A34A",
+      "minWeightKg": 8.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "cardboard",
+        "cardboard box",
+        "shipping box",
+        "corrugated",
+        "carton",
+        "parcel box",
+        "delivery box",
+        "cardboard tube",
+        "egg carton",
+        "kraft box"
+      ],
+      "disposalInstructions": [
+        "Flatten all cardboard boxes completely to save storage and transport volume.",
+        "Remove plastic packing tape, shipping labels, and inner foam inserts before bundling.",
+        "Keep dry and clean—greasy pizza boxes or water-soaked cardboard cannot be repulped."
+      ],
+      "eligibilityNote": "Eligible for bulk cardboard collection pickup (Minimum: 8 kg)."
+    },
+    {
+      "id": "E-waste",
+      "category": "E-waste (Chargers, Cables, Circuit Boards, Phones)",
+      "shortLabel": "E-waste",
+      "colorHex": "#7E22CE",
+      "minWeightKg": 2.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "e-waste",
+        "ewaste",
+        "electronic",
+        "electronics",
+        "charger",
+        "cable",
+        "usb cable",
+        "wire",
+        "circuit board",
+        "pcb",
+        "phone",
+        "smartphone",
+        "laptop",
+        "keyboard",
+        "mouse",
+        "headphones",
+        "earphones",
+        "router",
+        "adapter"
+      ],
+      "disposalInstructions": [
+        "Back up and factory-reset any phones, laptops, or storage devices to wipe personal data.",
+        "Coil cables neatly and detach removable batteries if safe to do so (tape terminals).",
+        "Never incinerate or discard in regular bins—precious metals and lead/mercury require certified e-waste dismantling."
+      ],
+      "eligibilityNote": "Eligible for certified e-waste pickup (Minimum: 2 kg)."
+    },
+    {
+      "id": "Glass",
+      "category": "Glass (Bottles & Jars)",
+      "shortLabel": "Glass",
+      "colorHex": "#0284C7",
+      "minWeightKg": 5.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "glass",
+        "glass bottle",
+        "jar",
+        "glass jar",
+        "wine bottle",
+        "beer bottle",
+        "sauce jar",
+        "jam jar",
+        "broken glass",
+        "cullet"
+      ],
+      "disposalInstructions": [
+        "Empty and rinse glass bottles and jars; remove metal or plastic lids and recycle them separately.",
+        "Do NOT crush or break intact glass; store upright in a sturdy box to prevent shards.",
+        "If glass is already broken, wrap tightly in thick newspaper and label clearly before pickup."
+      ],
+      "eligibilityNote": "Eligible for glass recovery pickup (Minimum: 5 kg)."
+    },
+    {
+      "id": "Metal",
+      "category": "Metal (Aluminum Cans, Steel, Copper Scrap)",
+      "shortLabel": "Metal",
+      "colorHex": "#EF4444",
+      "minWeightKg": 8.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "metal",
+        "aluminum",
+        "aluminium",
+        "can",
+        "cans",
+        "soda can",
+        "tin",
+        "steel",
+        "copper",
+        "brass",
+        "iron",
+        "scrap metal",
+        "foil",
+        "utensil",
+        "pipe"
+      ],
+      "disposalInstructions": [
+        "Rinse food tins and beverage cans; allow them to drain and dry completely.",
+        "Flatten aluminum cans to save space and handle sharp tin lids carefully.",
+        "Separate non-ferrous metals (aluminum, copper) from ferrous steel if collecting in bulk."
+      ],
+      "eligibilityNote": "Eligible for scrap metal collection pickup (Minimum: 8 kg)."
+    },
+    {
+      "id": "Organic",
+      "category": "Organic (Food Scraps, Garden & Wet Waste)",
+      "shortLabel": "Organic",
+      "colorHex": "#92400E",
+      "minWeightKg": 5.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "organic",
+        "wet waste",
+        "food",
+        "food scraps",
+        "kitchen waste",
+        "vegetable peel",
+        "fruit peel",
+        "garden waste",
+        "leaves",
+        "compost",
+        "coffee grounds",
+        "eggshells",
+        "leftovers",
+        "biodegradable"
+      ],
+      "disposalInstructions": [
+        "Keep strictly free of plastic bags, foil, rubber bands, and cutlery.",
+        "Drain excess liquid and line your wet-waste bin with newspaper or compostable bags.",
+        "Home compost if possible, or store in a sealed Brown wet-waste container for composting pickup."
+      ],
+      "eligibilityNote": "Eligible for organic composting pickup (Minimum: 5 kg)."
+    },
+    {
+      "id": "Paper",
+      "category": "Paper (Books, Newspapers, Office Paper)",
+      "shortLabel": "Paper",
+      "colorHex": "#22C55E",
+      "minWeightKg": 10.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "paper",
+        "book",
+        "books",
+        "textbook",
+        "novel",
+        "notebook",
+        "newspaper",
+        "magazine",
+        "office paper",
+        "kraft paper",
+        "flyer",
+        "brochure",
+        "envelope",
+        "receipt",
+        "stationery",
+        "manual",
+        "journal",
+        "diary",
+        "document",
+        "pages"
+      ],
+      "disposalInstructions": [
+        "Keep books, notebooks, newspapers, and office paper completely dry—wet or oil-stained paper cannot be pulped.",
+        "Remove plastic spiral bindings, laminated covers, or heavy metal clips from notebooks and textbooks when possible.",
+        "Tie books, notebooks, and newspapers into neat stacks for Green-bin paper recovery."
+      ],
+      "eligibilityNote": "Eligible for bulk Books, Notebooks, Newspapers & Office Paper collection pickup (Minimum: 10 kg)."
+    },
+    {
+      "id": "Plastic",
+      "category": "Plastic (PET/HDPE Bottles & Containers)",
+      "shortLabel": "Plastic",
+      "colorHex": "#FACC15",
+      "minWeightKg": 5.0,
+      "isPickupEligible": true,
+      "keywords": [
+        "plastic",
+        "pet",
+        "hdpe",
+        "bottle",
+        "bottles",
+        "water bottle",
+        "soda bottle",
+        "plastic container",
+        "shampoo bottle",
+        "detergent jug",
+        "milk jug",
+        "polythene",
+        "plastic wrap",
+        "tupperware",
+        "plastic cup"
+      ],
+      "disposalInstructions": [
+        "Empty all liquids and rinse lightly with water to prevent odor and contamination.",
+        "Crush PET bottles flat and screw caps back on so small caps are not lost during sorting.",
+        "Keep dry and store separately in a Yellow-tagged dry recyclable bag."
+      ],
+      "eligibilityNote": "Eligible for EcoSnap pickup once accumulated weight reaches at least 5 kg."
+    }
+  ]
+}
